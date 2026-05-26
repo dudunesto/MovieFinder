@@ -1,0 +1,71 @@
+.my-library {
+  padding: 4rem 2rem;
+}
+
+.my-library__header {
+  margin-bottom: 2.4rem;
+}
+
+.my-library__header h1 {
+  font-size: 3.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.my-library__subtitle {
+  color: var(--color-text-muted);
+  font-size: 1.5rem;
+}
+
+.my-library__tabs {
+  display: flex;
+  gap: 0.4rem;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 3rem;
+  overflow-x: auto;
+}
+
+.my-library__tab {
+  position: relative;
+  padding: 1.2rem 1.6rem;
+  color: var(--color-text-muted);
+  font-size: 1.5rem;
+  font-weight: 500;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: color var(--transition-fast);
+}
+
+.my-library__tab:hover {
+  color: var(--color-text);
+}
+
+.my-library__tab--active {
+  color: var(--color-accent);
+}
+
+.my-library__tab--active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 0.2rem;
+  background-color: var(--color-accent);
+}
+
+.my-library__count {
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-pill);
+  padding: 0.2rem 0.8rem;
+  font-size: 1.2rem;
+  min-width: 2.4rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .my-library__header h1 {
+    font-size: 4rem;
+  }
+}

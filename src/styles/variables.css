@@ -1,0 +1,39 @@
+:root {
+  /* Colores extraídos del diseño */
+  --color-bg: #0a0a0a;
+  --color-bg-elev: #141414;
+  --color-bg-card: #1a1a1a;
+  --color-bg-card-hover: #242424;
+
+  --color-text: #ffffff;
+  --color-text-muted: #b3b3b3;
+  --color-text-dim: #808080;
+
+  --color-accent: #f5c518;
+  --color-accent-hover: #ffd633;
+  --color-accent-dim: rgba(245, 197, 24, 0.15);
+
+  --color-blue-glow: rgba(0, 132, 255, 0.25);
+  --color-orange-glow: rgba(255, 102, 0, 0.25);
+
+  --color-border: #2a2a2a;
+  --color-border-strong: #3a3a3a;
+
+  --color-success: #4ade80;
+  --color-error: #f87171;
+
+  /* Tamaños */
+  --radius-sm: 0.6rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.6rem;
+  --radius-pill: 999rem;
+
+  --shadow-card: 0 0.4rem 1.6rem rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 4rem rgba(245, 197, 24, 0.15);
+
+  --container-max: 128rem;
+  --header-h: 7rem;
+
+  --transition-fast: 0.15s ease;
+  --transition: 0.25s ease;
+}
